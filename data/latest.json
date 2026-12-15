@@ -1,7 +1,7 @@
 {
-  "t": "2026-12-15T14:53:32.855Z",
+  "t": "2026-12-15T15:03:36.750Z",
   "AB": {
-    "cas": 50,
+    "cas": 51,
     "volny": 40,
     "obvykly": 49,
     "zdrzanie": 0,
@@ -17,7 +17,7 @@
   "AC": {
     "cas": 56,
     "volny": 46,
-    "obvykly": 54,
+    "obvykly": 55,
     "zdrzanie": 0,
     "dlzka": 568
   },
@@ -29,16 +29,16 @@
     "dlzka": 604
   },
   "AD": {
-    "cas": 138,
+    "cas": 139,
     "volny": 118,
-    "obvykly": 135,
+    "obvykly": 136,
     "zdrzanie": 0,
     "dlzka": 830
   },
   "DA": {
     "cas": 128,
     "volny": 112,
-    "obvykly": 125,
+    "obvykly": 126,
     "zdrzanie": 0,
     "dlzka": 808
   }
