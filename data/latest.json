@@ -1,44 +1,44 @@
 {
-  "t": "2026-12-17T17:07:24.460Z",
+  "t": "2026-12-17T20:57:06.494Z",
   "AB": {
-    "cas": 45,
+    "cas": 40,
     "volny": 40,
-    "obvykly": 47,
+    "obvykly": 40,
     "zdrzanie": 0,
     "dlzka": 500
   },
   "BA": {
-    "cas": 45,
+    "cas": 40,
     "volny": 41,
-    "obvykly": 46,
+    "obvykly": 41,
     "zdrzanie": 0,
     "dlzka": 506
   },
   "AC": {
-    "cas": 51,
+    "cas": 46,
     "volny": 46,
-    "obvykly": 52,
+    "obvykly": 46,
     "zdrzanie": 0,
     "dlzka": 568
   },
   "CA": {
-    "cas": 53,
+    "cas": 48,
     "volny": 49,
-    "obvykly": 54,
+    "obvykly": 49,
     "zdrzanie": 0,
     "dlzka": 604
   },
   "AD": {
-    "cas": 126,
+    "cas": 116,
     "volny": 117,
-    "obvykly": 128,
+    "obvykly": 117,
     "zdrzanie": 0,
     "dlzka": 830
   },
   "DA": {
-    "cas": 120,
+    "cas": 112,
     "volny": 113,
-    "obvykly": 121,
+    "obvykly": 113,
     "zdrzanie": 0,
     "dlzka": 808
   }
