@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-17T16:17:02.988Z",
+  "t": "2026-12-17T16:27:07.405Z",
   "AB": {
     "cas": 49,
     "volny": 40,
@@ -31,14 +31,14 @@
   "AD": {
     "cas": 134,
     "volny": 117,
-    "obvykly": 131,
+    "obvykly": 130,
     "zdrzanie": 0,
     "dlzka": 830
   },
   "DA": {
     "cas": 127,
     "volny": 112,
-    "obvykly": 124,
+    "obvykly": 123,
     "zdrzanie": 0,
     "dlzka": 808
   }
