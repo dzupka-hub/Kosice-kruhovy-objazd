@@ -1,5 +1,5 @@
 {
-  "t": "2026-12-18T16:13:12.672Z",
+  "t": "2026-12-18T16:23:16.980Z",
   "AB": {
     "cas": 53,
     "volny": 40,
@@ -24,7 +24,7 @@
   "CA": {
     "cas": 55,
     "volny": 49,
-    "obvykly": 55,
+    "obvykly": 54,
     "zdrzanie": 0,
     "dlzka": 604
   },
@@ -36,9 +36,9 @@
     "dlzka": 830
   },
   "DA": {
-    "cas": 127,
+    "cas": 126,
     "volny": 112,
-    "obvykly": 125,
+    "obvykly": 124,
     "zdrzanie": 0,
     "dlzka": 808
   }
